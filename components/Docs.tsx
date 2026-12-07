@@ -29,10 +29,10 @@ export default function Docs({ documents, minutes }: { documents: Item[]; minute
         <button type="button" className="card doc doc-btn" onClick={() => setOpen(true)} aria-haspopup="dialog">
           <div className="doc-top">
             <div className="ico"><FileIcon /></div>
-            <span className="tag mute">{minutes.length} súbory</span>
+            <span className="tag mute">{minutes.length} súborov</span>
           </div>
           <h3>Zápisnice</h3>
-          <p>Zápisy zo stretnutí tímu, od zadania po retrospektívu 1. šprintu.</p>
+          <p>Zápisy zo stretnutí tímu, od zadania po 4. šprint.</p>
           <span className="go"><ArrowIcon /></span>
         </button>
         {documents.map((d) => (

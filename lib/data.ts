@@ -18,6 +18,11 @@ export const about = {
 };
 
 export const minutes = [
+  { title: "Zápisnica 6. 12. 2026", text: "Vlastná mapa bez OpenFreeMap, záložka Príbeh miesta, doplnené chýbajúce licencie, plánovanie 5. šprintu", href: "/zapisnice/zapisnica_6_12_2026.docx" },
+  { title: "Zápisnica 26. 11. 2026", text: "Problémy s mapou (trasy rovnou čiarou, chýbajúce okolie), nové úlohy na opravu mapy", href: "/zapisnice/zapisnica_26_11_2026.docx" },
+  { title: "Zápisnica 22. 11. 2026", text: "Oprava SEO (0 chýb), review a retrospektíva 3. šprintu, plánovanie 4. šprintu", href: "/zapisnice/zapisnica_22_11_2026.docx" },
+  { title: "Zápisnica 19. 11. 2026", text: "Web nasadený na verejnej adrese, SEO audit (340 chýb) a úlohy na opravu", href: "/zapisnice/zapisnica_19_11_2026.docx" },
+  { title: "Zápisnica 12. 11. 2026", text: "Uzavretie 2. šprintu, plánovanie 3. šprintu (9 user stories, 44 bodov)", href: "/zapisnice/zapisnica_12_11_2026.docx" },
   { title: "Zápisnica 3. 11. 2026", text: "Zmena v tíme, retrospektíva 1. šprintu, demo stránky (Lighthouse 100/100/100)", href: "/zapisnice/zapisnica_3_11_2026.docx" },
   { title: "Zápisnica 27. 10. 2026", text: "Založenie GitHubu, Plane, plánovanie 2. šprintu", href: "/zapisnice/zapisnica_27_10_2026.docx" },
   { title: "Zápisnica 20. 10. 2026", text: "Výber technológií (React, Next.js), use case diagramy", href: "/zapisnice/zapisnica_20_10_2026.docx" },
